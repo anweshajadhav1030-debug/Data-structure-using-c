@@ -1,4 +1,5 @@
-lmplement Linear Search in C
+lmplement Linear Search in c
+//Assignment 3
 
 #include <stdio.h>
 
