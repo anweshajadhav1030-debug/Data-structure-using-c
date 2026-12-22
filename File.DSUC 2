@@ -1,5 +1,5 @@
 Use malloc()and calloc() to allocate memory dynamically 
-//Assignment  
+//Assignment 2
  
 #include <stdio.h>
 #include <stdlib.h>
